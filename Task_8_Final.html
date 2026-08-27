@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Fake Store</title>
+  <link rel="stylesheet" href="Task_8.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>🛒 FAKE STORE</h1>
+  </header>
+
+  <section class="controls-panel">
+    
+    <div class="control-row">
+      <label for="search-input">Search Product:</label>
+      <input type="text" id="search-input" placeholder="Type a product name">
+    </div>
+
+    
+    <div class="control-row" id="category-buttons"></div>
+
+    
+    <div class="control-row">
+      <span>Sort by price:</span>
+      <button id="sort-asc">Low → High</button>
+      <button id="sort-desc">High → Low</button>
+    </div>
+
+    <div class="product-meta">
+      <h3 id="product-count">Total Product:</h3>
+    </div>
+  </section>
+
+  <main class="apicard" id="products-grid"></main>
+
+  <script src="Task_8.js"></script>
+</body>
+</html>
